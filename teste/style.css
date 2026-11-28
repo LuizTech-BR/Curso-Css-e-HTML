@@ -5,7 +5,7 @@ header {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background-color: rgb(110, 109, 109);
+    background-color: rgba(77, 72, 72, 0.658);
     border-radius: 15px;
   }
 
@@ -22,9 +22,9 @@ menu {
 
 #menu a {
   text-decoration: none;
-  color: black;
+  color: rgb(0, 0, 0);
   font-size: 25px;
-  border: 2px solid white;
+  border: 2px solid rgb(8, 8, 8);
   padding: 10px;
   border-radius: 10px;
 }
@@ -40,25 +40,48 @@ a {
 }
 
 body {
-  background-color: rgb(175, 175, 175)
+  background-color: rgb(233, 231, 231)
 }
 
 
 h2 {
   text-align: center;
-  font-size: 60px;
-  background-color: rgb(38, 105, 248);
+  font-size: 50px;
+  background-color: rgb(17, 104, 204);
   border-radius: 1%;
+  border-radius: 10px;
+  margin: 100px;
+  margin-left: 300px;
+  margin-right: 300px;
 }
 
 div {
   width: 35px;
   font-size: 40px;
-
 }
 
 p {
-  background-color: rgb(134, 130, 130);
+  background-color: rgba(165, 161, 161, 0.493);
   border-radius: 10px;
-  font-size: 35px;
+  font-size: 27px;
+  margin: 10%;
+  border: 2px solid white;
+  border-color: black;
+}
+h3{
+  text-align: center;
+  font-style: italic;
+  font-size: 50px;
+  background-color: rgba(23, 38, 173, 0.733);
+  margin-left: 200px;
+  margin-right: 200px;
+  border-radius: 20px;
+}
+footer{
+  background-color: rgb(2, 64, 180);
+  width: 3000px;
+  height: 200px;
+}
+h4{
+  font-size: 40px;
 }
