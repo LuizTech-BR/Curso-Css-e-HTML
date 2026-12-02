@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ODS 12 — Consumo e Produção Responsáveis</title>
+  <!-- Carregamento do Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Fontes modernas e editoriais: Plus Jakarta Sans e Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            ods: {
+              gold: '#BF8B2E',     // Cor oficial da ODS 12 da ONU
+              dark: '#8F651C',
+              light: '#FDF8EE',
+              accent: '#D99B26',
+              forest: '#14281D',
+              emerald: '#1E4632',
+              cream: '#FAF9F6',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-ods-cream text-slate-800 antialiased selection:bg-ods-gold selection:text-white">
+
+  <!-- Menu de Navegação Lógico com position: sticky puro (HTML + CSS) -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-stone-200/80 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+      <!-- Identidade Visual da ODS 12 -->
+      <a href="#visao-geral" class="flex items-center gap-3 group shrink-0">
+        <div class="w-10 h-10 rounded-xl bg-ods-gold text-white font-display font-extrabold text-lg flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+          12
+        </div>
+        <div class="leading-tight">
+          <span class="block font-display font-bold text-slate-900 text-sm sm:text-base">ODS 12 • ONU</span>
+          <span class="block text-xs text-slate-500">Consumo e Produção Responsáveis</span>
+        </div>
+      </a>
+
+      <!-- Links Lógicos da Apresentação (Responsivo no Desktop e Mobile) -->
+      <nav aria-label="Menu lógico da apresentação" class="flex items-center gap-1.5 overflow-x-auto pb-1 md:pb-0">
+        <a href="#visao-geral" class="shrink-0 px-3.5 py-2 rounded-full text-xs font-semibold bg-stone-100 text-slate-700 hover:bg-ods-gold hover:text-white focus:bg-ods-gold focus:text-white transition-colors">
+          1. Visão Geral
+        </a>
+        <a href="#pilares" class="shrink-0 px-3.5 py-2 rounded-full text-xs font-semibold bg-stone-100 text-slate-700 hover:bg-ods-gold hover:text-white focus:bg-ods-gold focus:text-white transition-colors">
+          2. Pilares
+        </a>
+        <a href="#problematicas" class="shrink-0 px-3.5 py-2 rounded-full text-xs font-semibold bg-stone-100 text-slate-700 hover:bg-ods-gold hover:text-white focus:bg-ods-gold focus:text-white transition-colors">
+          3. Problemáticas
+        </a>
+        <a href="#solucoes" class="shrink-0 px-3.5 py-2 rounded-full text-xs font-semibold bg-stone-100 text-slate-700 hover:bg-ods-gold hover:text-white focus:bg-ods-gold focus:text-white transition-colors">
+          4. Soluções
+        </a>
+        <a href="#conexao" class="shrink-0 px-3.5 py-2 rounded-full text-xs font-semibold bg-ods-forest text-white hover:bg-ods-emerald focus:bg-ods-emerald transition-colors">
+          5. Conexão com o Projeto
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Conteúdo Principal -->
+  <main>
+
+    <!-- SEÇÃO 1: VISÃO GERAL DA ODS 12 -->
+    <section id="visao-geral" class="scroll-mt-24 py-14 sm:py-20 lg:py-24 px-4 sm:px-6 bg-gradient-to-b from-ods-light/80 to-ods-cream">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <!-- Texto Principal em Tópicos Claros -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-ods-gold/15 text-ods-dark font-semibold text-xs tracking-wide uppercase">
+            <span class="w-2 h-2 rounded-full bg-ods-gold"></span>
+            01 • Agenda 2030 da ONU
+          </div>
+
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.25rem] text-slate-900 leading-[1.12] tracking-tight">
+            Consumo e Produção <span class="text-ods-gold">Responsáveis</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-600 max-w-2xl leading-relaxed">
+            Garantir padrões sustentáveis de produção e consumo: <strong>fazer mais e melhor com menos recursos</strong>, reduzindo impactos ao longo de todo o ciclo de vida dos produtos.
+          </p>
+
+          <!-- 3 Tópicos-Chave de Impacto Visual -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 pt-2">
+            <div class="p-4 rounded-2xl bg-white border border-stone-200/80 shadow-sm">
+              <span class="text-xs font-bold uppercase tracking-wider text-ods-gold">Foco 01</span>
+              <p class="font-display font-bold text-slate-900 mt-1 text-sm sm:text-base">Menos Desperdício</p>
+              <p class="text-xs text-slate-500 mt-1">Reduzir perdas de alimentos, água e energia.</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white border border-stone-200/80 shadow-sm">
+              <span class="text-xs font-bold uppercase tracking-wider text-ods-gold">Foco 02</span>
+              <p class="font-display font-bold text-slate-900 mt-1 text-sm sm:text-base">Ciclo Circular</p>
+              <p class="text-xs text-slate-500 mt-1">Reutilizar, reciclar e prolongar a vida útil.</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white border border-stone-200/80 shadow-sm">
+              <span class="text-xs font-bold uppercase tracking-wider text-ods-gold">Foco 03</span>
+              <p class="font-display font-bold text-slate-900 mt-1 text-sm sm:text-base">Consciência</p>
+              <p class="text-xs text-slate-500 mt-1">Informação clara para decisões sustentáveis.</p>
+            </div>
+          </div>
+
+          <!-- Botões de Navegação da Apresentação -->
+          <div class="flex flex-wrap items-center gap-3 pt-2">
+            <a href="#pilares" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-ods-gold hover:bg-ods-dark text-white font-semibold text-sm shadow-md shadow-ods-gold/20 transition-all">
+              <span>Avançar para Pilares</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              </svg>
+            </a>
+            <a href="#problematicas" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-stone-100 text-slate-800 border border-stone-200 font-semibold text-sm transition-all">
+              <span>Ver Problemáticas</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Cartão Visual com Imagem Editorial -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl overflow-hidden shadow-xl border border-stone-200/80 bg-white">
+            <img
+              src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=900&q=80"
+              alt="Mãos segurando uma muda verde simbolizando cuidado ambiental e sustentabilidade"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x900/BF8B2E/FFFFFF?text=ODS+12+Sustentabilidade';"
+              class="w-full h-72 sm:h-96 object-cover"
+            />
+            <!-- Selo Sobreposto -->
+            <div class="p-5 sm:p-6 bg-white">
+              <div class="flex items-center justify-between gap-4">
+                <div>
+                  <span class="text-xs font-bold uppercase tracking-wider text-ods-gold">Meta Global</span>
+                  <h2 class="font-display font-bold text-slate-900 text-lg mt-0.5">Equilíbrio entre Economia e Natureza</h2>
+                </div>
+                <div class="w-12 h-12 rounded-2xl bg-ods-light border border-ods-gold/30 flex items-center justify-center shrink-0">
+                  <!-- Ícone Infinito (Símbolo Oficial da ODS 12) -->
+                  <svg class="w-7 h-7 text-ods-gold" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M18.178 8c5.096 0 5.096 8 0 8-5.095 0-7.133-8-12.739-8-4.585 0-4.585 8 0 8 5.606 0 7.644-8 12.74-8z" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SEÇÃO 2: OS 4 PILARES DA ODS 12 -->
+    <section id="pilares" class="scroll-mt-24 py-16 sm:py-20 px-4 sm:px-6 bg-white border-y border-stone-200/70">
+      <div class="max-w-6xl mx-auto">
+        <div class="max-w-2xl mb-12">
+          <span class="text-xs font-bold uppercase tracking-widest text-ods-gold">02 • Estrutura do Objetivo</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 mt-2">
+            Pilares Fundamentais da ODS 12
+          </h2>
+          <p class="text-slate-600 mt-2 text-sm sm:text-base">
+            Quatro frentes práticas que orientam governos, empresas e cidadãos.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Pilar 1 -->
+          <article class="p-6 rounded-2xl bg-ods-cream border border-stone-200/80 hover:border-ods-gold/60 hover:shadow-md transition-all flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-ods-gold/15 text-ods-gold flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-slate-900">Economia Circular</h3>
+              <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                <li class="flex items-start gap-2">
+                  <span class="text-ods-gold font-bold">•</span>
+                  <span>Aplicar os <strong>3Rs</strong>: Reduzir, Reutilizar e Reciclar.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-ods-gold font-bold">•</span>
+                  <span>Transformar resíduos em novos insumos.</span>
+                </li>
+              </ul>
+            </div>
+            <span class="mt-6 inline-block text-xs font-semibold text-ods-dark">Meta 12.5 • Resíduos</span>
+          </article>
+
+          <!-- Pilar 2 -->
+          <article class="p-6 rounded-2xl bg-ods-cream border border-stone-200/80 hover:border-ods-gold/60 hover:shadow-md transition-all flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-ods-gold/15 text-ods-gold flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-slate-900">Uso Eficiente</h3>
+              <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                <li class="flex items-start gap-2">
+                  <span class="text-ods-gold font-bold">•</span>
+                  <span>Gestão sustentável de água, solo e energia.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-ods-gold font-bold">•</span>
+                  <span>Evitar a extração predatória da natureza.</span>
+                </li>
+              </ul>
+            </div>
+            <span class="mt-6 inline-block text-xs font-semibold text-ods-dark">Meta 12.2 • Recursos Naturais</span>
+          </article>
+
+          <!-- Pilar 3 -->
+          <article class="p-6 rounded-2xl bg-ods-cream border border-stone-200/80 hover:border-ods-gold/60 hover:shadow-md transition-all flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-ods-gold/15 text-ods-gold flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-slate-900">Fim do Desperdício</h3>
+              <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                <li class="flex items-start gap-2">
+                  <span class="text-ods-gold font-bold">•</span>
+                  <span>Reduzir pela metade o desperdício de alimentos.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-ods-gold font-bold">•</span>
+                  <span>Otimizar transporte, estoque e consumo.</span>
+                </li>
+              </ul>
+            </div>
+            <span class="mt-6 inline-block text-xs font-semibold text-ods-dark">Meta 12.3 • Alimentação</span>
+          </article>
+
+          <!-- Pilar 4 -->
+          <article class="p-6 rounded-2xl bg-ods-cream border border-stone-200/80 hover:border-ods-gold/60 hover:shadow-md transition-all flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-ods-gold/15 text-ods-gold flex items-center justify-center mb-5">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+                </svg>
+              </div>
+              <h3 class="font-display font-bold text-lg text-slate-900">Educação & Dados</h3>
+              <ul class="mt-3 space-y-2 text-sm text-slate-600">
+                <li class="flex items-start gap-2">
+                  <span class="text-ods-gold font-bold">•</span>
+                  <span>Garantir acesso fácil à informação ambiental.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-ods-gold font-bold">•</span>
+                  <span>Incentivar empresas transparentes.</span>
+                </li>
+              </ul>
+            </div>
+            <span class="mt-6 inline-block text-xs font-semibold text-ods-dark">Meta 12.8 • Conscientização</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 3: PROBLEMÁTICAS ENVOLVIDAS -->
+    <section id="problematicas" class="scroll-mt-24 py-16 sm:py-20 px-4 sm:px-6 bg-ods-cream">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        
+        <!-- Imagem Lateral Ilustrativa -->
+        <div class="lg:col-span-5 order-2 lg:order-1">
+          <div class="rounded-3xl overflow-hidden shadow-lg border border-stone-200 bg-white">
+            <img
+              src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=900&q=80"
+              alt="Separação de resíduos recicláveis ilustrando o desafio do descarte"
+              onerror="this.onerror=null;this.src='https://placehold.co/800x700/14281D/FFFFFF?text=Desafios+e+Residuos';"
+              class="w-full h-72 sm:h-80 object-cover"
+            />
+            <div class="p-5 bg-ods-forest text-white">
+              <p class="text-xs uppercase tracking-wider text-ods-accent font-bold">Por que agir agora?</p>
+              <p class="text-sm text-stone-200 mt-1">
+                O modelo linear de <strong>“extrair → produzir → descartar”</strong> sobrecarrega o planeta e gera custos sociais e ambientais altos.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lista de Problemáticas em Tópicos Curtos -->
+        <div class="lg:col-span-7 order-1 lg:order-2 space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-amber-700">03 • Diagnóstico</span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900 mt-2">
+              Principais Problemáticas Envolvidas
+            </h2>
+            <p class="text-slate-600 mt-2 text-sm sm:text-base">
+              Os gargalos reais que justificam a criação de soluções digitais e educativas.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <div class="p-5 rounded-2xl bg-white border-l-4 border-amber-600 shadow-sm">
+              <h3 class="font-display font-bold text-slate-900 text-base sm:text-lg">1. Cultura do Descarte Rápido</h3>
+              <p class="text-sm text-slate-600 mt-1">
+                Consumo impulsivo, embalagens excessivas e produtos com vida útil curta aumentam o volume de lixo urbano e eletrônico.
+              </p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-white border-l-4 border-amber-600 shadow-sm">
+              <h3 class="font-display font-bold text-slate-900 text-base sm:text-lg">2. Desperdício na Cadeia Produtiva</h3>
+              <p class="text-sm text-slate-600 mt-1">
+                Grande parte dos alimentos e recursos naturais se perde antes mesmo de chegar ao consumidor final.
+              </p>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-white border-l-4 border-amber-600 shadow-sm">
+              <h3 class="font-display font-bold text-slate-900 text-base sm:text-lg">3. Falta de Informação Prática</h3>
+              <p class="text-sm text-slate-600 mt-1">
+                Muitas pessoas querem ajudar, mas não sabem onde descartar corretamente, como reaproveitar ou como identificar marcas sustentáveis.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SEÇÃO 4: SOLUÇÕES E APLICAÇÃO PRÁTICA -->
+    <section id="solucoes" class="scroll-mt-24 py-16 sm:py-20 px-4 sm:px-6 bg-ods-forest text-white">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-ods-accent">04 • Transformação</span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white mt-2">
+              Soluções Práticas e Papel da Tecnologia
+            </h2>
+          </div>
+          <p class="text-stone-300 text-sm max-w-md">
+            Como transformar os objetivos da ODS 12 em ações acessíveis através de plataformas digitais e hábitos simples.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Card Solução 1 -->
+          <div class="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+            <span class="inline-block px-3 py-1 rounded-full bg-ods-gold/20 text-ods-accent text-xs font-bold mb-4">Plataforma Web</span>
+            <h3 class="font-display font-bold text-lg text-white">Informação Centralizada</h3>
+            <ul class="mt-3 space-y-2 text-sm text-stone-300">
+              <li>• Guias rápidos de reciclagem e reaproveitamento.</li>
+              <li>• Linguagem visual, sem textos longos ou técnicos demais.</li>
+            </ul>
+          </div>
+
+          <!-- Card Solução 2 -->
+          <div class="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+            <span class="inline-block px-3 py-1 rounded-full bg-ods-gold/20 text-ods-accent text-xs font-bold mb-4">Ferramenta Prática</span>
+            <h3 class="font-display font-bold text-lg text-white">Conexão e Descarte Correto</h3>
+            <ul class="mt-3 space-y-2 text-sm text-stone-300">
+              <li>• Orientação sobre pontos de coleta e troca.</li>
+              <li>• Estímulo à economia local e colaborativa.</li>
+            </ul>
+          </div>
+
+          <!-- Card Solução 3 -->
+          <div class="p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+            <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold mb-4">Ação Individual</span>
+            <h3 class="font-display font-bold text-lg text-white">Consumo Consciente</h3>
+            <ul class="mt-3 space-y-2 text-sm text-stone-300">
+              <li>• Planejar compras para zerar sobras de comida.</li>
+              <li>• Priorizar itens duráveis, retornáveis e locais.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 5: CONEXÃO COM O PROJETO -->
+    <section id="conexao" class="scroll-mt-24 py-16 sm:py-20 px-4 sm:px-6 bg-ods-cream">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white rounded-3xl p-6 sm:p-10 border border-stone-200/80 shadow-md">
+          <div class="lg:col-span-7 space-y-5">
+            <span class="text-xs font-bold uppercase tracking-widest text-ods-gold">05 • Aplicação no Nosso Site</span>
+            <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-slate-900">
+              Conexão Direta com o Projeto
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Nosso site nasce para tirar a <strong>ODS 12</strong> do papel e aproximá-la da rotina das pessoas com design claro e objetivo.
+            </p>
+            <ul class="space-y-3 text-sm sm:text-base text-slate-700">
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-ods-gold/15 text-ods-dark font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                <span><strong>Clareza Visual:</strong> tópicos diretos que facilitam a compreensão imediata.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-ods-gold/15 text-ods-dark font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                <span><strong>Conscientização Prática:</strong> transforma metas globais da ONU em hábitos diários.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-ods-gold/15 text-ods-dark font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                <span><strong>Impacto Positivo:</strong> incentiva redução de resíduos e escolhas responsáveis.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="p-6 sm:p-8 rounded-3xl bg-gradient-to-br from-ods-gold to-ods-dark text-white shadow-lg space-y-4">
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-100">Resumo Final</span>
+              <h3 class="font-display font-extrabold text-xl sm:text-2xl leading-snug">
+                Pequenas escolhas mudam o impacto global.
+              </h3>
+              <p class="text-sm text-amber-50/95 leading-relaxed">
+                A tecnologia conecta informação acessível, consumo consciente e preservação ambiental em um só lugar.
+              </p>
+              <div class="pt-2">
+                <a href="#visao-geral" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-ods-forest hover:bg-slate-900 text-white font-semibold text-sm transition-colors">
+                  <span>Voltar ao Início ↑</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé Minimalista -->
+  <footer class="bg-slate-950 text-stone-400 py-8 px-4 sm:px-6 border-t border-white/10">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <div class="flex items-center gap-2.5">
+        <span class="w-6 h-6 rounded-md bg-ods-gold text-white font-bold flex items-center justify-center">12</span>
+        <span>Projeto de Apresentação • <strong>ODS 12 — Consumo e Produção Responsáveis</strong></span>
+      </div>
+      <span>Agenda 2030 • Desenvolvimento Sustentável</span>
+    </div>
+  </footer>
+</body>
+</html>
